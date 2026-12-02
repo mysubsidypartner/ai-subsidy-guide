@@ -28,15 +28,15 @@
   --bg: #f5f7fa;
   --white: #ffffff;
   --text: #1e293b;
-  --text-mid: #475569;
-  --text-soft: #94a3b8;
+  --text-mid: #334155;
+  --text-soft: #64748b;
   --border: #e2e8f0;
   --radius: 16px;
   --shadow: 0 2px 12px rgba(0,0,0,.07);
   --shadow-md: 0 4px 20px rgba(0,0,0,.10);
 }
 html { scroll-behavior: smooth; }
-body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; font-size: 15px; }
+body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; font-size: 16px; }
 
 header {
   background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
@@ -47,17 +47,17 @@ header {
 }
 header::before { content:''; position:absolute; top:-60px; right:-60px; width:260px; height:260px; background:rgba(255,255,255,.08); border-radius:50%; }
 header::after { content:''; position:absolute; bottom:-40px; left:-40px; width:180px; height:180px; background:rgba(255,255,255,.06); border-radius:50%; }
-.header-badge { display:inline-block; background:rgba(255,255,255,.2); color:#fff; padding:5px 18px; border-radius:100px; font-size:12px; font-weight:500; letter-spacing:.08em; margin-bottom:20px; }
+.header-badge { display:inline-block; background:rgba(255,255,255,.2); color:#fff; padding:5px 18px; border-radius:100px; font-size:13.5px; font-weight:500; letter-spacing:.08em; margin-bottom:20px; }
 header h1 { font-family:'Nunito','Noto Sans JP',sans-serif; font-size:clamp(24px,5vw,40px); font-weight:800; color:#fff; margin-bottom:14px; position:relative; z-index:1; }
-header p { color:rgba(255,255,255,.82); font-size:14px; max-width:540px; margin:0 auto; font-weight:300; position:relative; z-index:1; }
+header p { color:rgba(255,255,255,.82); font-size:15.5px; max-width:540px; margin:0 auto; font-weight:300; position:relative; z-index:1; }
 .wave { display:block; position:absolute; bottom:0; left:0; right:0; height:40px; }
 
 main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
 
 .purpose { background:var(--white); border-radius:var(--radius); padding:24px 28px; margin-bottom:40px; box-shadow:var(--shadow); display:flex; gap:16px; align-items:flex-start; animation:fadeUp .5s ease both; }
 .purpose-icon { font-size:28px; flex-shrink:0; }
-.purpose-label { font-size:11px; font-weight:700; color:var(--sky); letter-spacing:.12em; text-transform:uppercase; margin-bottom:6px; }
-.purpose p { font-size:14px; color:var(--text-mid); line-height:1.85; }
+.purpose-label { font-size:12.5px; font-weight:700; color:var(--sky); letter-spacing:.12em; text-transform:uppercase; margin-bottom:6px; }
+.purpose p { font-size:15.5px; color:var(--text-mid); line-height:1.85; }
 
 .section-head { display:flex; align-items:center; gap:10px; margin-bottom:24px; }
 .section-head h2 { font-size:18px; font-weight:700; color:var(--text); }
@@ -68,15 +68,15 @@ main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
 .step-card:not(:last-child)::before { content:''; position:absolute; left:21px; top:48px; bottom:-12px; width:2px; background:linear-gradient(to bottom,var(--sky-mid),transparent); }
 .step-num { width:44px; height:44px; border-radius:50%; background:var(--sky); color:#fff; font-family:'Nunito',sans-serif; font-size:18px; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 12px rgba(59,130,246,.35); }
 .step-body { flex:1; background:var(--white); border-radius:var(--radius); padding:20px 24px; box-shadow:var(--shadow); }
-.step-label { font-size:11px; font-weight:700; color:var(--sky); letter-spacing:.1em; text-transform:uppercase; margin-bottom:4px; }
-.step-body h3 { font-size:16px; font-weight:700; color:var(--text); margin-bottom:8px; }
-.step-body p { font-size:14px; color:var(--text-mid); }
-.step-note { margin-top:10px; background:var(--yellow-light); border-left:3px solid #eab308; border-radius:8px; padding:8px 14px; font-size:13px; color:#713f12; }
-.step-link { display:inline-flex; align-items:center; gap:6px; margin-top:12px; background:var(--sky-light); color:var(--sky); padding:8px 16px; border-radius:100px; font-size:13px; font-weight:500; text-decoration:none; transition:background .2s; }
+.step-label { font-size:12.5px; font-weight:700; color:var(--sky); letter-spacing:.1em; text-transform:uppercase; margin-bottom:4px; }
+.step-body h3 { font-size:17px; font-weight:700; color:var(--text); margin-bottom:8px; }
+.step-body p { font-size:15.5px; color:var(--text-mid); }
+.step-note { margin-top:10px; background:var(--yellow-light); border-left:3px solid #eab308; border-radius:8px; padding:8px 14px; font-size:14.5px; color:#713f12; }
+.step-link { display:inline-flex; align-items:center; gap:6px; margin-top:12px; background:var(--sky-light); color:var(--sky); padding:8px 16px; border-radius:100px; font-size:14.5px; font-weight:500; text-decoration:none; transition:background .2s; }
 .step-link:hover { background:var(--sky-mid); }
 
 .tab-bar { display:flex; gap:8px; margin-bottom:24px; animation:fadeUp .5s .2s ease both; }
-.tab-btn { flex:1; padding:14px 16px; background:var(--white); border:2px solid var(--border); border-radius:12px; cursor:pointer; font-family:'Noto Sans JP',sans-serif; font-size:14px; font-weight:500; color:var(--text-mid); display:flex; align-items:center; justify-content:center; gap:8px; transition:all .2s; }
+.tab-btn { flex:1; padding:14px 16px; background:var(--white); border:2px solid var(--border); border-radius:12px; cursor:pointer; font-family:'Noto Sans JP',sans-serif; font-size:15.5px; font-weight:500; color:var(--text-mid); display:flex; align-items:center; justify-content:center; gap:8px; transition:all .2s; }
 .tab-btn.active { background:var(--sky); border-color:var(--sky); color:#fff; box-shadow:0 4px 14px rgba(59,130,246,.3); }
 .tab-panel { display:none; }
 .tab-panel.active { display:block; animation:fadeUp .3s ease both; }
@@ -88,20 +88,20 @@ main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
 .doc-emoji { width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0; }
 .bg-blue{background:#eff6ff;} .bg-teal{background:#f0fdfa;} .bg-orange{background:#fff7ed;} .bg-purple{background:#faf5ff;} .bg-green{background:#f0fdf4;} .bg-red{background:#fef2f2;} .bg-yellow{background:#fefce8;} .bg-pink{background:#fdf2f8;}
 .doc-title-wrap { flex:1; }
-.doc-num { font-size:11px; font-weight:700; color:var(--text-soft); letter-spacing:.1em; text-transform:uppercase; }
-.doc-name { font-size:15px; font-weight:700; color:var(--text); }
+.doc-num { font-size:12.5px; font-weight:700; color:var(--text-soft); letter-spacing:.1em; text-transform:uppercase; }
+.doc-name { font-size:17px; line-height:1.5; font-weight:700; color:var(--text); }
 .doc-chips { display:flex; gap:6px; margin-top:5px; flex-wrap:wrap; }
-.chip { display:inline-block; padding:2px 10px; border-radius:100px; font-size:11px; font-weight:500; }
+.chip { display:inline-block; padding:2px 10px; border-radius:100px; font-size:12.5px; font-weight:500; }
 .chip-blue{background:#dbeafe;color:#1d4ed8;} .chip-orange{background:#fed7aa;color:#9a3412;} .chip-green{background:#dcfce7;color:#166534;} .chip-red{background:#fee2e2;color:#991b1b;} .chip-purple{background:#ede9fe;color:#6d28d9;}
 .doc-chevron { font-size:18px; color:var(--text-soft); transition:transform .3s ease; flex-shrink:0; margin-left:4px; }
 .doc-card.open .doc-chevron { transform:rotate(180deg); }
 .doc-header, .doc-header * { -webkit-user-select:text; user-select:text; }
 .doc-body { max-height:0; overflow:hidden; transition:max-height .4s ease; }
-.doc-card.open .doc-body { max-height:2400px; }
+.doc-card.open .doc-body { max-height:6000px; }
 .doc-inner { padding:0 22px 24px; border-top:1px solid var(--border); padding-top:20px; }
 
 .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px; }
-.btn { display:inline-flex; align-items:center; gap:7px; padding:10px 20px; border-radius:100px; font-size:13px; font-weight:700; text-decoration:none; border:none; cursor:pointer; font-family:'Noto Sans JP',sans-serif; transition:opacity .2s,transform .2s; }
+.btn { display:inline-flex; align-items:center; gap:7px; padding:10px 20px; border-radius:100px; font-size:14.5px; font-weight:700; text-decoration:none; border:none; cursor:pointer; font-family:'Noto Sans JP',sans-serif; transition:opacity .2s,transform .2s; }
 .btn:hover { opacity:.88; transform:translateY(-1px); }
 .btn-primary { background:var(--sky); color:#fff; box-shadow:0 3px 10px rgba(59,130,246,.35); }
 .btn-outline { background:var(--white); color:var(--sky); border:2px solid var(--sky-mid); }
@@ -111,8 +111,8 @@ main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
 .btn-disabled { background:#e2e8f0; color:#94a3b8; cursor:not-allowed; }
 .btn-disabled:hover { opacity:1; transform:none; }
 
-.info-block { border-radius:12px; padding:16px 18px; margin-bottom:14px; font-size:13.5px; line-height:1.8; }
-.info-block h4 { font-size:13px; font-weight:700; margin-bottom:8px; }
+.info-block { border-radius:12px; padding:16px 18px; margin-bottom:14px; font-size:15px; line-height:1.8; }
+.info-block h4 { font-size:14.5px; font-weight:700; margin-bottom:8px; }
 .info-note { background:var(--yellow-light); border-left:3px solid #eab308; }
 .info-note h4,.info-note p,.info-note li { color:#713f12; }
 .info-warn { background:var(--red-light); border-left:3px solid var(--red); }
@@ -127,27 +127,27 @@ main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
 .info-block li { margin-bottom:4px; }
 
 .check-list { list-style:none; padding:0; }
-.check-list li { display:flex; align-items:flex-start; gap:8px; padding:6px 0; font-size:13.5px; color:var(--text-mid); border-bottom:1px dashed var(--border); }
+.check-list li { display:flex; align-items:flex-start; gap:8px; padding:6px 0; font-size:15px; color:var(--text-mid); border-bottom:1px dashed var(--border); }
 .check-list li:last-child { border-bottom:none; }
 .check-list li::before { content:'🚩'; flex-shrink:0; margin-top:2px; }
 
 .divider { height:1px; background:var(--border); margin:18px 0; }
 
-.sub-card { background:var(--bg); border-radius:10px; padding:14px 18px; margin-bottom:12px; font-size:13.5px; }
-.sub-card h4 { font-size:13px; font-weight:700; color:var(--text); margin-bottom:8px; }
+.sub-card { background:var(--bg); border-radius:10px; padding:14px 18px; margin-bottom:12px; font-size:15px; }
+.sub-card h4 { font-size:14.5px; font-weight:700; color:var(--text); margin-bottom:8px; }
 
 .feature-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px; }
-.feature-item { background:var(--bg); border-radius:10px; padding:12px 14px; font-size:13px; color:var(--text-mid); }
-.feature-item strong { display:block; color:var(--text); font-size:13px; margin-bottom:2px; }
+.feature-item { background:var(--bg); border-radius:10px; padding:12px 14px; font-size:14.5px; color:var(--text-mid); }
+.feature-item strong { display:block; color:var(--text); font-size:14.5px; margin-bottom:2px; }
 
 .link-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
-.text-link { display:inline-flex; align-items:center; gap:5px; color:var(--sky); text-decoration:none; font-size:13px; font-weight:500; padding:7px 14px; background:var(--sky-light); border-radius:8px; transition:background .2s; }
+.text-link { display:inline-flex; align-items:center; gap:5px; color:var(--sky); text-decoration:none; font-size:14.5px; font-weight:500; padding:7px 14px; background:var(--sky-light); border-radius:8px; transition:background .2s; }
 .text-link:hover { background:var(--sky-mid); }
 
 .form-section { background:var(--bg); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
-.form-section h4 { font-size:13px; font-weight:700; color:var(--text); margin-bottom:10px; display:flex; align-items:center; gap:8px; }
+.form-section h4 { font-size:14.5px; font-weight:700; color:var(--text); margin-bottom:10px; display:flex; align-items:center; gap:8px; }
 
-footer { background:#1e293b; color:rgba(255,255,255,.45); text-align:center; padding:28px 20px; font-size:12.5px; line-height:1.9; }
+footer { background:#1e293b; color:rgba(255,255,255,.45); text-align:center; padding:28px 20px; font-size:14px; line-height:1.9; }
 footer a { color:rgba(255,255,255,.65); text-decoration:none; }
 footer a:hover { color:#7dd3fc; }
 
@@ -182,7 +182,7 @@ footer a:hover { color:#7dd3fc; }
 }
 .modal-head h2 {
   color:#fff;
-  font-size:17px;
+  font-size:18px;
   font-weight:700;
   display:flex;
   align-items:center;
@@ -191,7 +191,7 @@ footer a:hover { color:#7dd3fc; }
 }
 .modal-head p {
   color:rgba(255,255,255,.85);
-  font-size:13px;
+  font-size:14.5px;
   line-height:1.6;
 }
 
@@ -212,13 +212,13 @@ footer a:hover { color:#7dd3fc; }
   margin-bottom:12px;
 }
 .modal-item h4 {
-  font-size:13.5px;
+  font-size:15px;
   font-weight:700;
   color:#991b1b;
   margin-bottom:6px;
 }
 .modal-item p {
-  font-size:13px;
+  font-size:14.5px;
   color:#7f1d1d;
   line-height:1.75;
 }
@@ -227,7 +227,7 @@ footer a:hover { color:#7dd3fc; }
   margin-top:6px;
 }
 .modal-item li {
-  font-size:13px;
+  font-size:14.5px;
   color:#7f1d1d;
   line-height:1.75;
   margin-bottom:2px;
@@ -239,7 +239,7 @@ footer a:hover { color:#7dd3fc; }
   border-radius:12px;
   padding:16px 18px;
   margin-top:4px;
-  font-size:13px;
+  font-size:14.5px;
   color:#7c2d12;
   line-height:1.75;
 }
@@ -255,8 +255,8 @@ footer a:hover { color:#7dd3fc; }
   background:#f8fafc;
 }
 .modal-scroll-hint {
-  font-size:12px;
-  color:#94a3b8;
+  font-size:13.5px;
+  color:#64748b;
   flex:1;
 }
 .modal-agree-btn {
@@ -266,7 +266,7 @@ footer a:hover { color:#7dd3fc; }
   padding:12px 28px;
   border-radius:100px;
   font-family:'Noto Sans JP',sans-serif;
-  font-size:14px;
+  font-size:15.5px;
   font-weight:700;
   cursor:pointer;
   box-shadow:0 4px 14px rgba(220,38,38,.4);
@@ -289,7 +289,7 @@ footer a:hover { color:#7dd3fc; }
   padding:16px 20px;
   margin-bottom:40px;
   font-family:'Noto Sans JP',sans-serif;
-  font-size:14px;
+  font-size:15.5px;
   font-weight:700;
   color:#991b1b;
   cursor:pointer;
@@ -304,7 +304,7 @@ footer a:hover { color:#7dd3fc; }
 .notice-tab::after {
   content:'→';
   margin-left:auto;
-  font-size:16px;
+  font-size:17px;
   opacity:.6;
 }
 
@@ -319,7 +319,7 @@ footer a:hover { color:#7dd3fc; }
   border-radius:12px;
   padding:16px 24px;
   margin-bottom:40px;
-  font-size:15px;
+  font-size:16px;
   font-weight:700;
   text-decoration:none;
   box-shadow:0 4px 16px rgba(37,99,235,.3);
@@ -332,14 +332,42 @@ footer a:hover { color:#7dd3fc; }
 }
 .flow-btn::after {
   content:'↗';
-  font-size:16px;
+  font-size:17px;
   opacity:.8;
 }
+
+/* chips: 必須/加点 > 条件 > 情報 */
+.chip { padding:3px 11px; font-weight:700; }
+.chip-must { background:#1d4ed8; color:#fff; }
+.chip-bonus { background:#b45309; color:#fff; }
+.chip-cond { background:#fef2f2; color:#b91c1c; box-shadow:inset 0 0 0 1px #fecaca; }
+.chip-info { background:#f1f5f9; color:#475569; font-weight:500; }
+
+/* collapsible details */
+details.more { margin:10px 0 4px; }
+details.more > summary { cursor:pointer; color:var(--sky); font-weight:700; font-size:14.5px; list-style:none; display:inline-flex; align-items:center; gap:6px; padding:6px 0; }
+details.more > summary::-webkit-details-marker { display:none; }
+details.more > summary::before { content:'＋'; font-size:13px; }
+details.more[open] > summary::before { content:'－'; }
+details.more[open] > summary { margin-bottom:8px; }
+
+/* step tag & todo overview */
+.step-tag { display:inline-block; background:var(--sky); color:#fff; font-size:12.5px; font-weight:700; letter-spacing:.05em; padding:1px 9px; border-radius:6px; margin-right:8px; vertical-align:1px; }
+.todo-box { border:2px solid var(--sky-mid); border-radius:12px; padding:16px 20px; margin-bottom:14px; background:#fff; }
+.todo-box h4 { font-size:15px; font-weight:700; margin-bottom:6px; color:var(--text); }
+.todo-box ol { padding-left:22px; font-size:15px; color:var(--text); line-height:1.9; }
+
+/* scan guide */
+.scan-link { display:inline-flex; align-items:center; gap:6px; margin-top:16px; color:var(--sky); font-size:14.5px; font-weight:700; text-decoration:none; padding:8px 14px; background:var(--sky-light); border-radius:8px; }
+.scan-link:hover { background:var(--sky-mid); }
+.scan-link::after { content:'↓'; }
+.scan-guide { margin-top:48px; scroll-margin-top:20px; }
+.scan-card { background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow); border:1.5px solid var(--border); padding:22px 24px; }
 
 @media(max-width:600px){
   main{padding:32px 16px 60px;}
   .feature-grid{grid-template-columns:1fr;}
-  .tab-btn{font-size:13px;padding:12px 10px;}
+  .tab-btn{font-size:14.5px;padding:12px 10px;}
   .btn-row{flex-direction:column;}
   .btn{justify-content:center;}
 }
@@ -548,7 +576,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 01</div>
             <div class="doc-name">GビズIDプライム</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン取得</span><span class="chip chip-orange">要：マイナンバーカード</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">要：マイナンバーカード</span><span class="chip chip-info">オンライン取得</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -574,10 +602,12 @@ footer a:hover { color:#7dd3fc; }
             <p>GビズIDプライムを取得したら、<strong>マイページのTOP画面をキャプチャ</strong>してください。取得したキャプチャは、<strong>フォームに添付</strong>するか弊社担当者宛に <strong>メール/LINE</strong> でお送りください。スムーズな手続きのため、ご協力をお願いいたします。</p>
             <a href="https://drive.google.com/file/d/1nLQWr2URUfnJPpQ0WhJB0AzVtI7AAHkR/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-gray" style="margin-top:10px;border-radius:8px;">📖 キャプチャ取得マニュアル</a>
           </div>
-          <div class="feature-grid">
+          <details class="more"><summary>マイナンバーカードの有無による違いを見る</summary>
+<div class="feature-grid">
             <div class="feature-item"><strong>🪪 マイナンバーカードあり</strong>オンラインで即日取得可能。スマートフォンアプリの登録が必須です。</div>
             <div class="feature-item"><strong>📮 マイナンバーカードなし</strong>郵送手続きにて取得可能。スマートフォンアプリの登録が必須です。</div>
           </div>
+</details>
         </div></div>
       </div>
 
@@ -587,7 +617,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 02</div>
             <div class="doc-name">SECURITY ACTION 自己宣言ID</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン取得</span><span class="chip chip-green">即日発行</span><span class="chip chip-orange">★★二つ星</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">★★二つ星</span><span class="chip chip-info">オンライン取得</span><span class="chip chip-info">即日発行</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -598,6 +628,8 @@ footer a:hover { color:#7dd3fc; }
           </div>
           <div class="info-block info-warn">
             <h4>🚨 2026年4月1日（予定）から申込方法が変わりました！</h4>
+            <p>GビズIDプライムでログインして申し込みます。</p>
+            <details class="more"><summary>変更内容を詳しく見る</summary>
             <p style="margin-bottom:8px">申込から管理まで一新する「SECURITY ACTION管理システム」が新しく公開されました。ご利用にはGビズIDプライムまたはメンバーのアカウントが<strong>必須</strong>となります。</p>
             <p><strong>注意事項：</strong></p>
             <ul style="margin-top:6px">
@@ -605,19 +637,23 @@ footer a:hover { color:#7dd3fc; }
               <li>第2次公募（2026年5月頃〜）以降は、<strong>現在の自己宣言IDでは申請できなくなります。</strong></li>
               <li>以降はGビズIDを用いて新システムでの申込みが必要です。</li>
             </ul>
+          </details>
           </div>
-          <div class="info-block info-note">
-            <h4>✅ 申込直後に自己宣言IDを発行</h4>
-            <p>登録完了後、申込直後に自己宣言IDが発行されます。<br>
-            「<strong>5</strong>」から始まる<strong>11桁の数字</strong>をフォームに入力または直接ご教示ください。</p>
-            <p style="margin-top:6px; font-size:12px; opacity:.8">※フォーム入力時点で未取得の場合は、直接ご教示いただきますようお願いいたします。</p>
+          <div class="todo-box">
+            <h4>やることは4つです</h4>
+            <ol>
+              <li>情報セキュリティ自社診断</li>
+              <li>情報セキュリティ基本方針の作成・公開</li>
+              <li>「★★二つ星」で申し込む</li>
+              <li>自己宣言IDをご共有</li>
+            </ol>
           </div>
           <div class="info-block info-green">
             <h4>⭐ 星の選択：「★★二つ星」でお申し込みください</h4>
             <p>申込画面の取組段階は<strong>「★★二つ星」</strong>を選択してください。二つ星は、申込の前に次の<strong>2つの準備</strong>が必要です。下のツールを使えば、合わせて15分ほどで準備できます。</p>
           </div>
           <div class="info-block info-blue">
-            <h4>📝 申込前の準備①：情報セキュリティ自社診断</h4>
+            <h4><span class="step-tag">STEP 1</span>情報セキュリティ自社診断</h4>
             <p>25項目の質問に答え、<strong>合計点を控えて</strong>ください。かんたん採点ツールなら、クリックで回答するだけで合計点が自動で出ます。<strong>点数は何点でも申し込めます。</strong></p>
             <div class="btn-row" style="margin:10px 0 0">
               <a href="https://mysubsidypartner.github.io/jisha-shindan/" target="_blank" rel="noopener" class="btn btn-primary">🧮 かんたん採点ツール</a>
@@ -625,7 +661,7 @@ footer a:hover { color:#7dd3fc; }
             </div>
           </div>
           <div class="info-block info-blue">
-            <h4>📝 申込前の準備②：情報セキュリティ基本方針の作成・公開</h4>
+            <h4><span class="step-tag">STEP 2</span>情報セキュリティ基本方針の作成・公開</h4>
             <p><strong>基本方針メーカー</strong>に会社名などを入力すると、IPAのひな形をもとにした基本方針をPDFで作れます。作成した基本方針を<strong>自社ホームページや会社案内などで公開</strong>して、<strong>公開した年月を控えて</strong>ください。<br>※「個人情報保護方針（プライバシーポリシー）」だけでは基本方針とみなされません。</p>
             <div class="btn-row" style="margin:10px 0 0">
               <a href="kihon-houshin/" target="_blank" rel="noopener" class="btn btn-primary">🛠 基本方針メーカー</a>
@@ -633,14 +669,20 @@ footer a:hover { color:#7dd3fc; }
             </div>
           </div>
           <div class="info-block info-note">
-            <h4>✍️ 申込画面で入力する内容</h4>
+            <h4><span class="step-tag">STEP 3</span>二つ星で申し込む（申込画面で入力する内容）</h4>
             <ul>
               <li>「5分でできる自社診断」を実施し、基本方針を外部公開した旨に<strong>チェック</strong></li>
               <li><strong>自社診断 点数</strong>：準備①の合計点（半角数字）</li>
               <li><strong>基本方針 公開時期</strong>：公開した年月（<strong>YYYY/MM</strong>形式）</li>
               <li><strong>基本方針 公開方法</strong>：プルダウンから選択（自社ウェブサイト／会社案内やパンフレット／その他）</li>
             </ul>
-            <p style="margin-top:6px; font-size:12px; opacity:.8">※すでに一つ星をお持ちの方は、マイページの「宣言ステップアップ」から二つ星に変更できます（準備①②は同様に必要です）。</p>
+            <p style="margin-top:6px; font-size:13.5px; opacity:.8">※すでに一つ星をお持ちの方は、マイページの「宣言ステップアップ」から二つ星に変更できます（準備①②は同様に必要です）。</p>
+          </div>
+          <div class="info-block info-note">
+            <h4><span class="step-tag">STEP 4</span>自己宣言IDをご共有ください（申込直後に発行）</h4>
+            <p>登録完了後、申込直後に自己宣言IDが発行されます。<br>
+            「<strong>5</strong>」から始まる<strong>11桁の数字</strong>をフォームに入力または直接ご教示ください。</p>
+            <p style="margin-top:6px; font-size:13.5px; opacity:.8">※フォーム入力時点で未取得の場合は、直接ご教示いただきますようお願いいたします。</p>
           </div>
         </div></div>
       </div>
@@ -651,7 +693,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 03</div>
             <div class="doc-name">IT戦略ナビ with「IT戦略マップ」</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン作成</span><span class="chip chip-orange">PDF提出</span><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span><span class="chip chip-cond">PDF提出</span><span class="chip chip-info">オンライン作成</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -673,7 +715,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 04</div>
             <div class="doc-name">省力化ナビ</div>
-            <div class="doc-chips"><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -701,21 +743,23 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 05</div>
             <div class="doc-name">成長加速マッチングサービス</div>
-            <div class="doc-chips"><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
         <div class="doc-body"><div class="doc-inner">
-          <p style="font-size:13.5px;color:var(--text-mid);margin-bottom:16px">中小企業庁が運営し、事業拡大や新規事業立ち上げなどの成長志向を持つ事業者が、支援者とつながることができる公的マッチングプラットフォームです。</p>
-          <div class="sub-card">
+          <p style="font-size:15px;color:var(--text-mid);margin-bottom:16px">中小企業庁が運営し、事業拡大や新規事業立ち上げなどの成長志向を持つ事業者が、支援者とつながることができる公的マッチングプラットフォームです。</p>
+          <details class="more"><summary>サービスの特徴を見る</summary>
+<div class="sub-card">
             <h4>📌 サービスの特徴</h4>
-            <ul style="font-size:13.5px;color:var(--text-mid);padding-left:18px;line-height:2">
+            <ul style="font-size:15px;color:var(--text-mid);padding-left:18px;line-height:2">
               <li>挑戦課題を登録 → 支援者から提案を受け取る</li>
               <li>登録・利用は<strong>無料</strong></li>
               <li>IT導入補助金の交付申請において、挑戦課題が「掲載中」の場合、<strong>加点対象</strong>となります</li>
             </ul>
-            <p style="font-size:12px;color:var(--text-soft);margin-top:8px">※マッチング後に支援者から提案される支援メニューの費用は、各支援者にご確認ください</p>
+            <p style="font-size:13.5px;color:var(--text-soft);margin-top:8px">※マッチング後に支援者から提案される支援メニューの費用は、各支援者にご確認ください</p>
           </div>
+</details>
           <div class="info-block info-warn">
             <h4>⚠️ 注意事項</h4>
             <ul>
@@ -729,13 +773,13 @@ footer a:hover { color:#7dd3fc; }
           <div class="info-block info-blue">
             <h4>📸 キャプチャのご共有をお願いします</h4>
             <p>ステータスが「<strong>掲載中</strong>」となりましたら、画面キャプチャを取得してご共有ください。</p>
-            <img src="https://i.imgur.com/tZbKioN.png" alt="掲載中ステータス確認画面の例" style="width:100%;border-radius:8px;margin-top:12px;border:1px solid rgba(59,130,246,.2);">
+            <details class="more"><summary>「掲載中」画面の例を見る</summary><img src="https://i.imgur.com/tZbKioN.png" alt="掲載中ステータス確認画面の例" style="width:100%;border-radius:8px;margin-top:12px;border:1px solid rgba(59,130,246,.2);"></details>
           </div>
           <div class="link-row">
             <a href="https://mirasapo-connect.go.jp/" target="_blank" rel="noopener" class="text-link">▶ サービス詳細・登録はこちら</a>
             <a href="https://drive.google.com/file/d/1d3rMNsCUZuv4X8OzSat1-3dZtHzJ7eM2/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline" style="border-radius:8px;">📖 マニュアル</a>
           </div>
-          <p style="font-size:11.5px;color:var(--text-soft);margin-top:10px">出典：mirasapo-connect.go.jp（中小企業庁）/ YouTube 説明動画</p>
+          <p style="font-size:13px;color:var(--text-soft);margin-top:10px">出典：mirasapo-connect.go.jp（中小企業庁）/ YouTube 説明動画</p>
         </div></div>
       </div>
 
@@ -745,12 +789,12 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 06</div>
             <div class="doc-name">履歴事項全部証明書</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span><span class="chip chip-red">3ヶ月以内</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">3ヶ月以内</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
         <div class="doc-body"><div class="doc-inner">
-          <p style="font-size:13.5px;color:var(--text-mid);margin-bottom:16px">法務局でご取得いただけます。</p>
+          <p style="font-size:15px;color:var(--text-mid);margin-bottom:16px">法務局でご取得いただけます。</p>
           <div class="btn-row">
             <a href="https://www.moj.go.jp/MINJI/minji10.html" target="_blank" rel="noopener" class="btn btn-primary">🌐 法務局 取得方法</a>
             <a href="https://drive.google.com/file/d/1YaWcTFlKIML5D22RwhPzMSVRSp79d1Zw/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">📖 見本</a>
@@ -760,16 +804,7 @@ footer a:hover { color:#7dd3fc; }
             <li>発行日が申請日より <strong>3ヶ月以内</strong> のもの</li>
             <li><strong>全ページ</strong> 揃っていること</li>
           </ul>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -779,12 +814,12 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 07</div>
             <div class="doc-name">法人税納税証明書</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span><span class="chip chip-red">直近分</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">直近分</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
         <div class="doc-body"><div class="doc-inner">
-          <p style="font-size:13.5px;color:var(--text-mid);margin-bottom:16px">管轄の税務署でご取得いただけます。</p>
+          <p style="font-size:15px;color:var(--text-mid);margin-bottom:16px">管轄の税務署でご取得いただけます。</p>
           <div class="btn-row">
             <a href="https://www.nta.go.jp/about/organization/access/map.htm" target="_blank" rel="noopener" class="btn btn-primary">🌐 税務署を探す</a>
             <a href="https://drive.google.com/file/d/1drBLg5oMmwjvEn22A-GNWP0kgbw-IoXK/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">📖 見本</a>
@@ -795,16 +830,7 @@ footer a:hover { color:#7dd3fc; }
             <li><strong>直近分</strong>であること</li>
             <li>発行元が「<strong>税務署</strong>」であること</li>
           </ul>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -814,7 +840,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 08</div>
             <div class="doc-name">決算書</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span><span class="chip chip-red">直近分</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">直近分</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -825,16 +851,7 @@ footer a:hover { color:#7dd3fc; }
           <ul class="check-list">
             <li>直近分の<strong>前期決算書</strong>であること</li>
           </ul>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -844,7 +861,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 09</div>
             <div class="doc-name">フォーム入力</div>
-            <div class="doc-chips"><span class="chip chip-purple">入力必須</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-info">フォーム入力</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -852,7 +869,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="form-section">
             <h4>📄 通常枠・W申請の方</h4>
             <a href="https://s57i7.share-na2.hsforms.com/2avTSvWl3SNeWEufM3ChTzg" target="_blank" rel="noopener" class="btn btn-teal">▶ 【通常枠/法人】フォームはこちら</a>
-            <p style="font-size:12px;color:var(--text-soft);margin-top:8px">※W申請：通常枠とインボイス枠の両方を申請する方</p>
+            <p style="font-size:13.5px;color:var(--text-soft);margin-top:8px">※W申請：通常枠とインボイス枠の両方を申請する方</p>
           </div>
           <div class="form-section">
             <h4>📑 インボイス枠申請の方</h4>
@@ -888,7 +905,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 01</div>
             <div class="doc-name">GビズIDプライム</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン取得</span><span class="chip chip-orange">要：マイナンバーカード</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">要：マイナンバーカード</span><span class="chip chip-info">オンライン取得</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -914,10 +931,12 @@ footer a:hover { color:#7dd3fc; }
             <p>GビズIDプライムを取得したら、<strong>マイページのTOP画面をキャプチャ</strong>してください。取得したキャプチャは、<strong>フォームに添付</strong>するか弊社担当者宛に <strong>メール/LINE</strong> でお送りください。</p>
             <a href="https://drive.google.com/file/d/1nLQWr2URUfnJPpQ0WhJB0AzVtI7AAHkR/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-gray" style="margin-top:10px;border-radius:8px;">📖 キャプチャ取得マニュアル</a>
           </div>
-          <div class="feature-grid">
+          <details class="more"><summary>マイナンバーカードの有無による違いを見る</summary>
+<div class="feature-grid">
             <div class="feature-item"><strong>🪪 マイナンバーカードあり</strong>オンラインで即日取得可能。スマートフォンアプリの登録が必須です。</div>
             <div class="feature-item"><strong>📮 マイナンバーカードなし</strong>郵送手続きにて取得可能。スマートフォンアプリの登録が必須です。</div>
           </div>
+</details>
         </div></div>
       </div>
 
@@ -927,7 +946,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 02</div>
             <div class="doc-name">SECURITY ACTION 自己宣言ID</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン取得</span><span class="chip chip-green">即日発行</span><span class="chip chip-orange">★★二つ星</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">★★二つ星</span><span class="chip chip-info">オンライン取得</span><span class="chip chip-info">即日発行</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -938,21 +957,29 @@ footer a:hover { color:#7dd3fc; }
           </div>
           <div class="info-block info-warn">
             <h4>🚨 2026年4月1日（予定）から申込方法が変わりました！</h4>
+            <p>GビズIDプライムでログインして申し込みます。</p>
+            <details class="more"><summary>変更内容を詳しく見る</summary>
             <ul>
               <li>SECURITY ACTION管理システムにGビズIDでログインし手続きを行ってください</li>
               <li>第2次公募（2026年5月頃〜）以降は、<strong>現在の自己宣言IDでは申請できなくなります。</strong></li>
             </ul>
+          </details>
           </div>
-          <div class="info-block info-note">
-            <h4>✅ 申込直後に自己宣言IDを発行</h4>
-            <p>登録完了後、申込直後に自己宣言IDが発行されます。<br>「<strong>5</strong>」から始まる<strong>11桁の数字</strong>をフォームに入力または直接ご教示ください。</p>
+          <div class="todo-box">
+            <h4>やることは4つです</h4>
+            <ol>
+              <li>情報セキュリティ自社診断</li>
+              <li>情報セキュリティ基本方針の作成・公開</li>
+              <li>「★★二つ星」で申し込む</li>
+              <li>自己宣言IDをご共有</li>
+            </ol>
           </div>
           <div class="info-block info-green">
             <h4>⭐ 星の選択：「★★二つ星」でお申し込みください</h4>
             <p>申込画面の取組段階は<strong>「★★二つ星」</strong>を選択してください。二つ星は、申込の前に次の<strong>2つの準備</strong>が必要です。下のツールを使えば、合わせて15分ほどで準備できます。</p>
           </div>
           <div class="info-block info-blue">
-            <h4>📝 申込前の準備①：情報セキュリティ自社診断</h4>
+            <h4><span class="step-tag">STEP 1</span>情報セキュリティ自社診断</h4>
             <p>25項目の質問に答え、<strong>合計点を控えて</strong>ください。かんたん採点ツールなら、クリックで回答するだけで合計点が自動で出ます。<strong>点数は何点でも申し込めます。</strong></p>
             <div class="btn-row" style="margin:10px 0 0">
               <a href="https://mysubsidypartner.github.io/jisha-shindan/" target="_blank" rel="noopener" class="btn btn-primary">🧮 かんたん採点ツール</a>
@@ -960,7 +987,7 @@ footer a:hover { color:#7dd3fc; }
             </div>
           </div>
           <div class="info-block info-blue">
-            <h4>📝 申込前の準備②：情報セキュリティ基本方針の作成・公開</h4>
+            <h4><span class="step-tag">STEP 2</span>情報セキュリティ基本方針の作成・公開</h4>
             <p><strong>基本方針メーカー</strong>に会社名などを入力すると、IPAのひな形をもとにした基本方針をPDFで作れます。作成した基本方針を<strong>自社ホームページや会社案内などで公開</strong>して、<strong>公開した年月を控えて</strong>ください。<br>※「個人情報保護方針（プライバシーポリシー）」だけでは基本方針とみなされません。</p>
             <div class="btn-row" style="margin:10px 0 0">
               <a href="kihon-houshin/" target="_blank" rel="noopener" class="btn btn-primary">🛠 基本方針メーカー</a>
@@ -968,14 +995,18 @@ footer a:hover { color:#7dd3fc; }
             </div>
           </div>
           <div class="info-block info-note">
-            <h4>✍️ 申込画面で入力する内容</h4>
+            <h4><span class="step-tag">STEP 3</span>二つ星で申し込む（申込画面で入力する内容）</h4>
             <ul>
               <li>「5分でできる自社診断」を実施し、基本方針を外部公開した旨に<strong>チェック</strong></li>
               <li><strong>自社診断 点数</strong>：準備①の合計点（半角数字）</li>
               <li><strong>基本方針 公開時期</strong>：公開した年月（<strong>YYYY/MM</strong>形式）</li>
               <li><strong>基本方針 公開方法</strong>：プルダウンから選択（自社ウェブサイト／会社案内やパンフレット／その他）</li>
             </ul>
-            <p style="margin-top:6px; font-size:12px; opacity:.8">※すでに一つ星をお持ちの方は、マイページの「宣言ステップアップ」から二つ星に変更できます（準備①②は同様に必要です）。</p>
+            <p style="margin-top:6px; font-size:13.5px; opacity:.8">※すでに一つ星をお持ちの方は、マイページの「宣言ステップアップ」から二つ星に変更できます（準備①②は同様に必要です）。</p>
+          </div>
+          <div class="info-block info-note">
+            <h4><span class="step-tag">STEP 4</span>自己宣言IDをご共有ください（申込直後に発行）</h4>
+            <p>登録完了後、申込直後に自己宣言IDが発行されます。<br>「<strong>5</strong>」から始まる<strong>11桁の数字</strong>をフォームに入力または直接ご教示ください。</p>
           </div>
         </div></div>
       </div>
@@ -986,7 +1017,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 03</div>
             <div class="doc-name">IT戦略ナビ with「IT戦略マップ」</div>
-            <div class="doc-chips"><span class="chip chip-blue">オンライン作成</span><span class="chip chip-orange">PDF提出</span><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span><span class="chip chip-cond">PDF提出</span><span class="chip chip-info">オンライン作成</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1008,7 +1039,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 04</div>
             <div class="doc-name">省力化ナビ</div>
-            <div class="doc-chips"><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1036,12 +1067,12 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 05</div>
             <div class="doc-name">成長加速マッチングサービス</div>
-            <div class="doc-chips"><span class="chip chip-blue">加点対象</span></div>
+            <div class="doc-chips"><span class="chip chip-bonus">加点</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
         <div class="doc-body"><div class="doc-inner">
-          <p style="font-size:13.5px;color:var(--text-mid);margin-bottom:16px">中小企業庁が運営する公的マッチングプラットフォームです。</p>
+          <p style="font-size:15px;color:var(--text-mid);margin-bottom:16px">中小企業庁が運営する公的マッチングプラットフォームです。</p>
           <div class="info-block info-warn">
             <h4>⚠️ 注意事項</h4>
             <ul>
@@ -1053,7 +1084,7 @@ footer a:hover { color:#7dd3fc; }
           </div>
           <div class="info-block info-blue">
             <p>ステータスが「<strong>掲載中</strong>」となりましたら、画面キャプチャを取得してご共有ください。</p>
-            <img src="https://i.imgur.com/tZbKioN.png" alt="掲載中ステータス確認画面の例" style="width:100%;border-radius:8px;margin-top:12px;border:1px solid rgba(59,130,246,.2);">
+            <details class="more"><summary>「掲載中」画面の例を見る</summary><img src="https://i.imgur.com/tZbKioN.png" alt="掲載中ステータス確認画面の例" style="width:100%;border-radius:8px;margin-top:12px;border:1px solid rgba(59,130,246,.2);"></details>
           </div>
           <div class="link-row">
             <a href="https://mirasapo-connect.go.jp/" target="_blank" rel="noopener" class="text-link">▶ サービス詳細・登録はこちら</a>
@@ -1068,7 +1099,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 06</div>
             <div class="doc-name">運転免許証または住民票</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1090,16 +1121,7 @@ footer a:hover { color:#7dd3fc; }
               <li>QRコードを含む<strong>マイナンバーや保険者番号・本籍の記載がない</strong>こと</li>
             </ul>
           </div>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -1109,12 +1131,12 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 07</div>
             <div class="doc-name">所得税納税証明書</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span><span class="chip chip-red">直近分</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">直近分</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
         <div class="doc-body"><div class="doc-inner">
-          <p style="font-size:13.5px;color:var(--text-mid);margin-bottom:16px">管轄の税務署でご取得いただけます。</p>
+          <p style="font-size:15px;color:var(--text-mid);margin-bottom:16px">管轄の税務署でご取得いただけます。</p>
           <div class="btn-row">
             <a href="https://www.nta.go.jp/about/organization/access/map.htm" target="_blank" rel="noopener" class="btn btn-primary">🌐 税務署を探す</a>
             <a href="https://drive.google.com/file/d/1Q5HMET8h0irae4dmZlidq7gtR9H0pHVV/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">📖 見本</a>
@@ -1125,16 +1147,7 @@ footer a:hover { color:#7dd3fc; }
             <li><strong>直近分</strong>であること</li>
             <li>発行元が「<strong>税務署</strong>」であること</li>
           </ul>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -1144,7 +1157,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 08</div>
             <div class="doc-name">確定申告書第一表の控え</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1158,20 +1171,11 @@ footer a:hover { color:#7dd3fc; }
           </ul>
           <div class="info-block info-blue" style="margin-top:14px">
             <h4>✅ ❶・❷ どちらかでの確認が必要です</h4>
-            <p><strong>❶</strong> 受信通知・メール詳細があるか<br><span style="font-size:12px">※ web上での取得の場合</span></p>
+            <p><strong>❶</strong> 受信通知・メール詳細があるか<br><span style="font-size:13.5px">※ web上での取得の場合</span></p>
             <p style="margin-top:8px"><strong>❷</strong> 「受付日時」「受付番号」「電子申告済み」の文言が記載されているか</p>
-            <p style="margin-top:10px; font-size:12px; opacity:.85">※ 書類のタイトルが「確定申告書」と異なる場合は、正しい書類か確認いたしますのでご連絡ください。</p>
+            <p style="margin-top:10px; font-size:13.5px; opacity:.85">※ 書類のタイトルが「確定申告書」と異なる場合は、正しい書類か確認いたしますのでご連絡ください。</p>
           </div>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -1181,7 +1185,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 09</div>
             <div class="doc-name">決算書書類一式</div>
-            <div class="doc-chips"><span class="chip chip-orange">書類</span><span class="chip chip-red">直近分</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-cond">直近分</span><span class="chip chip-info">書類</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1193,16 +1197,7 @@ footer a:hover { color:#7dd3fc; }
             <h4>📋 以下どちらかの決算書であること</h4>
             <p>① <strong>青色申告決算書</strong><br>② <strong>白色申告 収支内訳書</strong></p>
           </div>
-          <div class="divider"></div>
-          <div class="sub-card">
-            <h4>🏪 コンビニで書類をPDFにスキャンする方法</h4>
-            <p style="font-size:13px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:12px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
-            <div class="btn-row" style="margin-bottom:0">
-              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
-              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
-              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
-            </div>
-          </div>
+          <a href="#scan-guide" class="scan-link">🏪 コンビニでのスキャン方法はこちら</a>
         </div></div>
       </div>
 
@@ -1212,7 +1207,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="doc-title-wrap">
             <div class="doc-num">Doc 10</div>
             <div class="doc-name">フォーム入力</div>
-            <div class="doc-chips"><span class="chip chip-purple">入力必須</span></div>
+            <div class="doc-chips"><span class="chip chip-must">必須</span><span class="chip chip-info">フォーム入力</span></div>
           </div>
           <span class="doc-chevron">⌄</span>
         </button>
@@ -1220,7 +1215,7 @@ footer a:hover { color:#7dd3fc; }
           <div class="form-section">
             <h4>📄 通常枠・W申請の方</h4>
             <a href="https://share-na2.hsforms.com/2fGy3QmF6Qc-J7DFxfEovRQs57i7" target="_blank" rel="noopener" class="btn btn-teal">▶ 【通常枠/個人】フォームはこちら</a>
-            <p style="font-size:12px;color:var(--text-soft);margin-top:8px">※W申請：通常枠とインボイス枠の両方を申請する方</p>
+            <p style="font-size:13.5px;color:var(--text-soft);margin-top:8px">※W申請：通常枠とインボイス枠の両方を申請する方</p>
           </div>
           <div class="form-section">
             <h4>📑 インボイス枠申請の方</h4>
@@ -1239,6 +1234,19 @@ footer a:hover { color:#7dd3fc; }
 
     </div>
   </div>
+
+  <!-- ===== コンビニスキャン ===== -->
+  <section id="scan-guide" class="scan-guide">
+    <div class="section-head"><div class="section-dot"></div><h2>🏪 コンビニで書類をPDFにスキャンする方法</h2></div>
+    <div class="scan-card">
+      <p style="font-size:14.5px;color:var(--text-mid);margin-bottom:10px"><strong>必要なもの：</strong> 30円（1枚あたり）／ USBメモリーまたはスマートフォンアプリ<br><span style="font-size:13.5px">※セブンイレブンスキャン用アプリが必要です（iOS / Android）</span></p>
+      <div class="btn-row" style="margin-bottom:0">
+              <a href="https://www.sej.co.jp/services/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 セブンイレブン</a>
+              <a href="https://www.family.co.jp/services/print/scan.html" target="_blank" rel="noopener" class="btn btn-gray">🏪 ファミリーマート</a>
+              <a href="https://www.lawson.co.jp/service/others/multicopy/" target="_blank" rel="noopener" class="btn btn-gray">🏪 ローソン</a>
+            </div>
+    </div>
+  </section>
 
 </main>
 
